@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "RAKSHA",
+    "slug": "raksha",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "raksha",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-build-properties",
+        {
+          "ios": {
+            "newArchEnabled": true
+          },
+          "android": {
+            "newArchEnabled": true
+          }
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "RAKSHA needs location for emergency SOS and navigation."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "RAKSHA needs photo access to attach evidence to emergency reports.",
+          "cameraPermission": "RAKSHA needs camera access to capture emergency scene photos."
+        }
+      ],
+      "expo-notifications"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.raksha.app",
+      "infoPlist": {}
+    },
+    "android": {
+      "package": "com.raksha.app",
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "SEND_SMS",
+        "RECORD_AUDIO"
+      ]
+    },
+    "extra": {
+      "router": {
+        "origin": false
+      }
+    }
+  }
+}
